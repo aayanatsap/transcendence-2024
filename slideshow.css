@@ -1,0 +1,13 @@
+.one{
+  align-items: center;
+  text-align: center;
+}
+body{
+  background-color: black;
+}
+.textarea{
+  text-align: center;
+  color: white;
+  font-size: 25px;
+
+}

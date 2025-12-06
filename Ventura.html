@@ -1,0 +1,676 @@
+<html>
+  <head>
+    <link rel="stylesheet" href="C:/Users/harsh/Downloads/bootstrap-3.3.7-dist/bootstrap-3.3.7-dist/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css" rel="stylesheet"/>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" type="image/jpg" href="logo.png"/>
+    
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700&family=Poppins:wght@400;500;600;700;800;900&display=swap');
+      </style>
+    <title>Ventura | Transcendence 2024</title>
+    <link rel="stylesheet" href="styleshome.css">
+    <link rel="stylesheet" href="emporia.css">
+    <link rel="stylesheet" href="https://dl.dropbox.com/s/w9ywuzlvqvv7kln/codepen-template.scss">
+    <style>
+    html, body{
+        max-width: 100%;
+        overflow-x: hidden;
+        background-color: transparent;
+    }
+    @font-face {
+                font-family: 'JostBold';
+                src: url(fonts/Jost-Bold.ttf);
+            }
+@font-face {
+                font-family: 'JostMed';
+                src: url(fonts/Jost-Medium.ttf);
+            }
+ @font-face {
+                font-family: 'JostLight';
+                src: url(fonts/Jost-Light.ttf);
+            }
+@font-face {
+                font-family: 'Gotham';
+                src: url(fonts/Gotham\ Black\ Regular.ttf);
+            }
+@font-face {
+                font-family: 'LemonMilk';
+                src: url(fonts/LEMONMILK-Medium.otf);
+            }
+@font-face {
+                font-family: 'Chopin';
+                src: url(fonts/Chopin-Trial-Bold-BF65b1d691a55be.otf);
+            }
+        a{color: #000;}
+    .content1{
+        align-content: center;
+        max-width: 90%;
+        width: 100%; text-align: center;
+    }
+    .row {
+        margin: 0;
+    }
+        .content2{
+            padding: 150px;
+        }
+        .noise{
+            font-family: Mont; font-size: 80px; color: white; text-align: center;
+        }
+        .eventsbig{
+            font-family: Mont; font-size:120px; color: red;letter-spacing: 10;
+        }
+        .column {
+    float: left;
+    width: 50%;
+    padding: 0px;
+    height: auto;
+        }
+        .column2 {
+    float: left;
+    width: 32%;
+    padding: 0px;
+    height: auto;
+        }
+        .row:after {
+    content: "";
+    display: table;
+    clear: both;
+    }
+        #youretard{
+            padding-top: 50px;
+        }
+        .content{
+        align-content: center;
+        width: 100%;
+            height: 80%;
+            /* background-color: rgba(21,21,21,0.8); */
+            background-size: cover;
+    }
+
+        .split{
+            width:100%;
+        }
+    main{
+        width: 100%;
+        height:700px;
+        background-repeat: no-repeat;
+        background-size: cover;
+        opacity: 0.8;
+        padding: 1% 0;
+        position: relative;
+        background: rgba(21,21,21,0.8);
+        box-shadow: 0px -10px 60px rgba(0,0,0,0.25);
+    }
+        #container1{
+            margin-top: 12%;
+        }
+
+    footer p{
+        font-size: .8rem;
+        font-weight: bold;
+        color: #ccc;
+    }
+    footer a{color: #ccc;}
+    /* --- Important Pen Styles --- */
+
+    .zoom{
+        overflow: hidden;
+        padding-bottom: 55%;
+    }
+    .zoom img{
+        position: fixed;
+        top: 15%;
+        left: 50%;
+        max-width: 200%;
+        width: 100%;
+        transform: translateX(-50%);
+        overflow: hidden;
+    }
+    @media (max-width: 667px) {
+        .zoom{
+            overflow: hidden;
+            padding-bottom: 50%;
+        }
+
+    }
+        .multicolortext {
+            background-image: linear-gradient(to right, red,white);
+            -webkit-background-clip: text;
+            -moz-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .vl {
+    border-left: 1px solid red;
+    height: 450px;
+    position: absolute;
+    left: 50%;
+    margin-left: -3px;
+    top: 8%;
+    }
+        .button {
+    background-color: white;
+    color: black;
+    border: 2px solid red; /* Green *//* Green */
+            height: 100px;
+            width: 100px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    -webkit-transition-duration: 0.4s; /* Safari */
+    transition-duration: 0.4s;
+            position: relative;
+            border-radius: 100%;
+            margin: 0px;
+    }
+        .button1{
+            background-color: black;
+            color: red;
+            border-width: 2px;
+            border-color: white;
+            height: 80px;
+            width: 80px;
+            margin-left: 30px;
+            margin-top: 20px;
+        }
+        .button2{
+            background-color: rgba(0,0,0,0);
+            border-color: white;
+            border-width: 2px;
+            color:white;
+            height: 60px;
+            width: 200px;
+            border-radius: 10px;
+            margin-top: 40px;
+        }
+        .buttonevent{
+            margin-top: 0%;
+        }
+    .button1:hover {
+    transform: scale(1.2);
+    }
+        .button2:hover {
+    background-color: white;
+            color: red;
+            border-color: 2px solid white;
+    }
+        .social{
+            margin-left: 30px;
+        }
+        table{
+            width: 60%;
+        }
+        th{
+            padding: 20px;
+        }
+        td{
+            padding: 20px;
+        }
+        .conta{
+            padding-left: 0%;
+        }
+    #navbar {
+    overflow: hidden;
+    /*background-image: linear-gradient(red, rgba(172,0,0,1), rgba(100,0,0,1), rgba(50,0,0,1), black 99%);*/
+        background-color: black;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 17px ;
+    transition: 0.4s;
+    width: 100%;
+    top: 0;
+    z-index: 80;
+        border-radius: 5px;
+        display: inline-block;
+        text-align: center;
+        align-items: center;
+        position:relative;
+    }
+        #navbar li {
+    align-items: center;
+    }
+
+
+
+    #navbar a {
+    color: white;
+    text-align: center;
+    padding: 10px 10px;
+    text-decoration: none;
+    font-size: 17px;
+        font-family: 'JostBold';
+    line-height: 45px;
+    border-radius: 4px;
+    }
+    .navbar-nav.navbar-center {
+        position: absolute;
+        left: 50%;
+        transform: translatex(-50%);
+    }
+    @media(max-width:  1500px){
+        .navbar-nav.navbar-center {
+            position: relative;
+            left: 0;
+            transform: translateX(0);
+    }}
+
+    #navbar #logo>img {
+    height: 120px;
+        padding-top: 0px;
+        width: auto;
+        padding-left: 3%;
+        padding-right: 6%;
+        float: left;
+        margin-top: -20px;
+    }
+    @media(max-width:1200px){
+    #navbar #logo>img {
+    height: 120px;
+        padding-top: 0px;
+        width: auto;
+        padding-left: 0%;
+        padding-right: 6%;
+        float: left;
+        margin-top: 0px;
+    }
+    }
+
+    .nav>li>a:focus, .nav>li>a:hover {
+            display: inline-block;
+    text-align: center;
+            text-decoration: none;
+            background-color: transparent !important;
+        align-items: center;
+    }
+
+        #navbar-centered {
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    font-size: 20px;
+            display: inline-block;
+            align-items: center;
+        }
+
+        #idontlikeyou{
+            font-size: 100px;
+        }
+
+
+    @media screen and (max-width: 5080px) {
+    #navbar a {
+        float: none;
+        display: block;
+        text-align: left;
+    }
+    #navbar-right {
+        float: none;
+    }
+
+        @media (max-width: 1200px) {
+    .navbar-header {
+        float: none;
+    }
+    .navbar-left,.navbar-right {
+        float: none !important;
+    }
+    .navbar-toggle {
+        display: block;
+        z-index: 3000;
+        padding-top: 35px;
+    }
+    .navbar-collapse {
+        border-top: 1px solid transparent;
+        box-shadow: inset 0 1px 0 rgba(255,255,255,0.1);
+        background-color: black;
+        z-index: 3000;
+        max-height: 70%;
+        height: 70%;
+    }
+    .navbar-fixed-top {
+        top: 0;
+        border-width: 0 0 1px;
+    }
+    .navbar-collapse.collapse {
+        display: none!important;
+    }
+    .navbar-nav {
+        float: none!important;
+        margin-top: 7.5px;
+    }
+    .navbar-nav>li {
+        float: none;
+    }
+    .navbar-nav>li>a {
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+    .collapse.in{
+        display:block !important;
+        background-color: black;
+        z-index: 3000;
+        overflow-y: auto;
+        max-height: 70%;
+        height: auto;
+    }
+            #bruh{
+                margin-top: 120px;
+            }
+    .zoom{
+            padding-bottom: 50%;
+        }
+
+
+    }
+        #idontwant{
+            margin-left: 0px;
+        }
+        #idontw{
+            margin-left: 30px;
+        }
+        @media(max-width: 1510px){
+            .column2 {
+        width: 30%;
+            }
+        }
+        @media(max-width: 1400px){
+            .column2{
+                width: 46%;
+            }
+            #logonoone{
+                display: none;
+            }
+            #idontw{
+                margin-left: 0px;
+            }
+        }
+        @media(max-width: 700px){
+            .conta{
+                padding-left: 7%;
+            }
+                table{
+                width: 90%
+            }
+        }
+        @media(max-width: 700px){
+            .column2{
+                width: 100%;
+            }
+            .social{
+                margin-left: 0px;
+            }
+            #idontwant{
+                margin-left: 15px;
+            }
+            #idontw{
+                margin-left: 15px;
+            }
+            ul{
+                padding-left: 10px;
+            }
+            .button1{
+                margin-left: 10px;
+            }
+            .content2{
+                padding: 50px;
+            }
+            #youretard{
+                padding-top: 100px;
+            }
+            #idontlikeyou{
+                font-size: 70px
+            }
+        }
+        @media(max-width: 410px){
+            .socials{
+                font-size: 3.5vw;
+            }
+        }
+        .w3-row-padding{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+        }
+        .w3-card {
+            background-color: rgba(60,60,60,0.4);
+            border-radius: 20px;
+            padding-top: 15px;
+            padding-bottom: -15px;
+            width: 350px;
+            margin-left: 30px;
+            margin-right: 30px;
+        }
+        .w3-center {
+            text-align: center;
+        }
+    }
+
+    </style>
+    <style>
+        .text2 p, .text2 h8{
+            margin: 4px 0px 4px 0px;
+        }
+        .text2 {
+            padding-top: 15px;
+        }
+        .box-2 {
+            height: 200px;
+        }
+        .wrapper {
+            height: auto;
+        }
+        .foreground, .background {
+            transform: none;
+        }
+        .zoom{
+            overflow: hidden;
+            padding-bottom: 55%;
+        }
+        .zoom img{
+            position: fixed;
+            /*top: 15%;*/
+            left: 50%;
+            max-width: 200%;
+            width: 100%;
+            transform: translateX(-50%);
+            overflow: hidden;
+        }
+        @media (max-width: 667px) {
+            .zoom{
+                overflow: hidden;
+                padding-bottom: 50%;
+            }
+            .box-1, .box-2{
+                width: 110%;
+            }
+            .wrapper{
+                opacity: 0.8;
+            }
+        }
+        @media (max-width: 1200px) {
+            .zoom{
+                padding-bottom: 50%;
+            }
+        }
+        .text2 p{
+            font-weight: 500;
+            color: white;
+        }
+    </style>
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body class="opa">
+   
+
+
+    <div id="background" style="background-image: url('Event backgrounds/3.webp');"></div>
+
+    <div id="idk">
+        <div id="navbar" style="opacity: 1; background-color: rgba(0, 0, 0, 0);">
+        <button type="button" data-toggle="collapse" class="navbar-toggle" data-target="#bruh">
+            <a style="margin-top: 0px; margin-right: 0px;padding: 0;" href="#default" id="logo"><span style="font-size: 40px;color: white;padding-top: 50px;">&#9778;</span></a>
+            </button><div class="fade-in"><div style="position: relative;">
+                <a href="" id="logo" href="index.html"><img class="someimg" src="logo.png"></a></div>
+                <div class="container10" style="position: relative;"><div id="bruh" class="collapse navbar-collapse" style="text-align: center;">
+                    <ul class="nav navbar-nav navbar-center" style = "font-family: 'JostBold';">
+                
+                        <li style="font-family: 'JostBold';"><a href="index.html">HOME</a></li>
+                            <li><a href="format.html">EVENTS</a></li>
+                            <li><a href="about.html">ABOUT</a></li>
+                            <li><a href="regis.html">REGISTER</a></li>
+                            <li><a href="rules.html">RULES</a></li>
+                            <li><a href="Brochure.pdf">BROCHURE</a></li>
+                            <li><a href="team.html">TEAM</a></li> 
+                            <li><a href="contact.html">CONTACT US</a></li>
+                    </ul>
+                    </div></div>
+        
+                </div>
+        
+        </div>
+        <script>
+            function checkScroll(){
+                var startY = $('.navbar').height() * 2; 
+        
+                if($(window).scrollTop() > startY){
+                    $('.navbar').addClass("scrolled");
+                }else{
+                    $('.navbar').removeClass("scrolled");
+                }
+            }
+        
+            if($('.navbar').length > 0){
+                $(window).on("scroll load resize", function(){
+                    checkScroll();
+                });
+            }
+        </script>
+            
+        <header class="zoom" style="background-color: transparent;height: 800px;">
+            <img src="./Event_Logos/Ventura.webp"style="width: 500px; height: auto;margin-bottom: 65px; margin-top: -100px;margin-left:-9px">
+        </header>
+        <div class="wrapper" style="height: auto;">
+            <section>
+              <div class="bgimg">
+              </div>
+              <h2 style="font-family: 'JostBold';">VENTURA</h2>
+              <br>
+              <h3 style="font-family: 'JostMed';">Business Event</h3>
+              <br><br>
+              <p1 style="font-family: 'JostLight';">Unleash your strategic business prowess and research capabilities to revolutionise economic development like never before. Using a profound understanding of the human mind, business acumen, and sensible scientific reasoning, give the world a taste of your potential by becoming tomorrow's greatest tycoon. Unleash your executive know-how, win your conquests, and rise to the top! 
+            </p1>
+              <h5> </h5>
+              <br><br>
+              <div class="container">
+                <style>
+                  .box-1 {
+                    margin: 0px 20px 0px 20px;
+                  }
+                  @media(max-width: 780px) {
+                    .box-1 {
+                      margin: 20px 0px 20px 0px;
+                    }
+                  }
+                </style>
+                <div class="box-1">
+                  <div class="text1">
+                    <h7 style="font-family: 'JostMed';">Guidelines</h7>
+                    <p style="font-family: 'JostLight';">-This is a duo event.</p>
+                    <p style="font-family: 'JostLight';">-Students from 9th to 12th are eligible to participate in this event.</p>
+                    <p style="font-family: 'JostLight';">-Participants will be required to carry their devices and source of internet/wifi connection.</p>
+                    <p style="font-family: 'JostLight';">-Further details of the event will be communicated to the participants after registration.</p>
+                  </div>
+                </div>
+              </div>
+                <h1></h1>
+
+                <button class="registerButton" type="button" onclick="location.href='regis.html'">Register</button>
+            </section>
+        </div>
+    
+
+        <div id="footer" class="row" style="height: auto; padding-top: 50px;">
+            <center>
+                
+            </center>
+             <center>
+                <div class="irvin_aanya" style="padding-left: 30px;" >
+                    <center><div class="column1" id="idontw" style="margin-right: 50px;padding-top: 20px; display: inline-block; margin-left: -440px;margin-top: 70px;">
+                        <center><h3 style="font-family: 'JostMed'; font-size: 30px; color: #FFD700; text-align: center; margin-left: 500px;margin-top:-50px;">TITLE</h3></center>
+                        <center><h3 style="font-family: 'JostMed'; font-size: 30px; color: #FFD700; text-align: center; margin-left: 500px;margin-top:-15px">SPONSOR</h3></center>
+                        <center><img src="tmcc.png" style="width:250px;margin-left: 500px;margin-top: -50px;""></center>
+                        <h1 style="font-family: 'JostMed'; font-size: 30px; color: red; text-align: center; margin-left: 500px;margin-top:0px">SPONSORS</h1>
+                        <img src="ptaoba.png" style="width:175px;padding-bottom: 20px;margin-left: 500px;margin-top: 40px;">
+                        <img src="micro.png" style="width:160px;padding-bottom: 20px;margin-left: 500px;margin-top: 40px;">
+
+                    </div></center>
+                    <div class="column2" id="foot_links" style="margin-left: 850px;padding-top: 35px;">
+                        <h1 class="social" style="font-family: 'JostMed'; font-size: 30px; color: red; text-align: center;">Quick Links</h1>
+            
+                    <ul style="font-family: 'JostLight'; font-size: 20px; color: white;list-style-type: none;" ><br>
+            
+                        <a href="format.html"><li style="color: white;margin-left: 30px;">Events</li></a>
+                        <a href="about.html"><li style="color: white;margin-left: 30px;">About</li></a>
+                        <a href="regis.html"><li style="color: white;margin-left: 30px;">Register</li></a>
+                        <a href="rules.html"><li style="color: white;margin-left: 30px;">Rules</li></a>
+                        <a href="Brochure.pdf"><li style="color: white;margin-left: 30px;">Brochure</li></a>
+                        <a href="contact.html"><li style="color: white;margin-left: 30px;">Contact Us</li></a>
+                    </ul>
+                        <br>
+                        <h1 class="social" style="font-family: 'JostMed'; font-size: 30px; color: red; text-align: center;">We're Social!</h1>
+                       <a href = "https://www.instagram.com/transcendence.sjbhs/" target="_blank"><i class="fa fa-instagram" aria-hidden="true" style="margin: none; padding: none; color: #fff; font-size:5em"></i></a>
+                      <!--  <a href = "https://www.instagram.com/transcendence.sjbhs/"><button class="button button1" style="width: 50px;height: 50px;border-color: black;color:black;"><i class="fa fa-instagram" aria-hidden="true" style="margin: none; padding: none;margin-left:-20px ; color: red; font-size:5em"></i></button></a> -->
+                      <!-- <a href = "https://www.facebook.com/transcendence.sjbhs"><button class="button button3" style="width: 50px;height: 50px;border-color: black;"><img src="new_logos/fb.png" style="width: 30px;height: auto; margin: none;padding: 0;padding-right: 5px;padding-bottom: 5px;"></button></a> -->
+            
+                        </div>
+                    <div class="column2" id="idontwant" style="margin-right: none;padding-top: 20px; display: inline-block;">
+            
+            
+                        <h1 style="font-family: 'JostMed'; font-size: 30px; color: red; text-align: center;"></h1>
+                        <center><img></center>
+            
+                        <center><img></center>
+            
+                        <center><img></center>
+                    </div>
+            </center>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <!-- <p style="font-family: 'JostMed'; font-size: 15px; font-weight: 600; color: grey; text-align: center; margin-bottom:30px ;"> <span>&#169;</span>  2022 St Joseph's Boys' High School. All Rights Reserved</p> -->
+            <p style="font-family: 'JostMed'; font-size: 15px; font-weight: 600; color: #a4a4a4; text-align: center; margin-left: 100px;">Website designed and developed by<br>Aayan Bothra &emsp; | &emsp; Chris D'Souza <br> Nikhil Wintifred</p>
+        </div>
+        </div>
+                
+        <script>
+            $(window).scroll(function() {
+        var scroll = $(window).scrollTop();
+        $(".zoom img").css({
+            transform: 'translate3d(-50%, -'+(scroll/100)+'%, 0) scale('+(100 + scroll/10)/100+')',
+            opacity: '+'+(100/scroll)
+        
+            // "-webkit-filter": "blur(" + (scroll/200) + "px)",
+            // filter: "blur(" + (scroll/200) + "px)"
+        
+        });
+        });
+        </script>
+    </div>
+    
+
+
+
+    </body>
+</html>

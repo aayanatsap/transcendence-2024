@@ -1,0 +1,1626 @@
+
+<html>
+<head>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+<link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css" rel="stylesheet"/>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" type="image/jpg" href="logo.png"/>
+    <title>Individual Registrations | Transcendence 2024</title>
+    <link rel="stylesheet" href="styleshome.css">
+    <link rel="stylesheet" href="https://dl.dropbox.com/s/w9ywuzlvqvv7kln/codepen-template.scss">
+
+
+<style>
+  html, body{
+      max-width: 100%;
+    overflow-x: hidden;
+    background-color: transparent;
+}
+    a{color: #000;}
+    .row {
+        margin: 0px;
+    }
+.content1{
+    align-content: center;
+	max-width: 90%;
+    width: 100%; text-align: center;
+
+}
+select, input{
+    color: #595959;
+}
+    .radio {
+        display: inline-block;
+        padding-left: 5px   ;
+    }
+
+    .content2{
+        padding: 150px;
+    }
+    .noise{
+        font-family: Mont; font-size: 80px; color: white; text-align: center;
+    }
+    .eventsbig{
+        font-family: Mont; font-size:120px; color: red;letter-spacing: 10;
+    }
+    .column {
+  float: left;
+  width: 50%;
+  padding: 0px;
+  height: auto;
+    }
+    .column2 {
+  float: left;
+  width: 32%;
+  padding: 0px;
+  height: auto;
+    }
+    .row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+    #youretard{
+        padding-top: 50px;
+    }
+    .content{
+    align-content: center;
+    width: 100%;
+        height: 80%;
+        background-color: rgba(21,21,21,0.8);
+        background-size: cover;
+}
+    .split{
+        width:100%;
+    }
+main{
+    width: 100%;
+    height:700px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    opacity: 0.8;
+	padding: 1% 0;
+	position: relative;
+	background: rgba(21,21,21,0.8);
+	box-shadow: 0px -10px 60px rgba(0,0,0,0.25);
+}
+    #container1{
+        margin-top: 12%;
+    }
+
+footer p{
+	font-size: .8rem;
+	font-weight: bold;
+	color: #ccc;
+}
+footer a{color: #ccc;}
+/* --- Important Pen Styles --- */
+
+.zoom{
+	overflow: hidden;
+	padding-bottom: 55%;
+}
+.zoom img{
+	position: fixed;
+	top: 15%;
+	left: 50%;
+	max-width: 200%;
+	width: 100%;
+	transform: translateX(-50%);
+    overflow: hidden;
+}
+@media (max-width: 667px) {
+	.zoom{
+		overflow: hidden;
+		padding-bottom: 50%;
+	}
+
+}
+
+.multicolortext {
+        background-image: linear-gradient(to right, red,white);
+        -webkit-background-clip: text;
+        -moz-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+
+    .vl {
+  border-left: 1px solid red;
+  height: 450px;
+  position: absolute;
+  left: 50%;
+  margin-left: -3px;
+  top: 8%;
+}
+     .button {
+  background-color: white;
+  color: black;
+  border: 2px solid red; /* Green *//* Green */
+         height: 100px;
+         width: 100px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  -webkit-transition-duration: 0.4s; /* Safari */
+  transition-duration: 0.4s;
+         position: relative;
+         border-radius: 100%;
+         margin: 0px;
+}
+    .button1{
+        background-color: black;
+        color: red;
+        border-width: 2px;
+        border-color: white;
+        height: 80px;
+         width: 80px;
+        margin-left: 30px;
+        margin-top: 20px;
+    }
+    .button2{
+        background-color: rgba(0,0,0,0);
+        border-color: white;
+        border-width: 2px;
+        color:white;
+        height: 60px;
+        width: 200px;
+        border-radius: 10px;
+        margin-top: 40px;
+        margin: 70px;
+    }
+    .buttonevent{
+        margin-top: 0%;
+    }
+.button1:hover {
+  transform: scale(1.2);
+}
+    .button2:hover {
+  background-color: white;
+        color: red;
+        border-color: 2px solid white;
+}
+    .social{
+        margin-left: 30px;
+    }
+
+    table{
+    }
+th{
+        padding: 10px 0px;
+        text-align: center;
+    }
+    td{
+        padding: 10px 0px;
+        text-align: center;
+    }
+
+   #navbar {
+  overflow: hidden;
+ /*background-image: linear-gradient(red, rgba(172,0,0,1), rgba(100,0,0,1), rgba(50,0,0,1), black 99%);*/
+    background-color: black;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding-top: 15px;
+  transition: 0.4s;
+  width: 100%;
+  top: 0;
+  z-index: 80;
+    border-radius: 5px;
+    display: inline-block;
+    text-align: center;
+    align-items: center;
+    position:relative;
+}
+    #navbar li {
+   align-items: center;
+}
+
+
+#navbar a {
+  color: white;
+  text-align: center;
+  padding: 10px 10px;
+  text-decoration: none;
+  font-size: 17px;
+  font-family: 'JostBold';
+  line-height: 45px;
+  border-radius: 4px;
+}
+.navbar-nav.navbar-center {
+    position: absolute;
+    left: 50%;
+    transform: translatex(-50%);
+}
+@media(max-width:  1500px){
+    .navbar-nav.navbar-center {
+        position: relative;
+        left: 0;
+        transform: translateX(0);
+}}
+
+#navbar #logo>img {
+  height: 120px;
+    padding-top: 0px;
+    width: auto;
+    padding-left: 3%;
+    padding-right: 6%;
+    float: left;
+    margin-top: -20px;
+}
+@media(max-width:1200px){
+   #navbar #logo>img {
+  height: 120px;
+    padding-top: 0px;
+    width: auto;
+    padding-left: 0%;
+    padding-right: 6%;
+    float: left;
+    margin-top: 0px;
+}
+}
+
+.nav>li>a:focus, .nav>li>a:hover {
+        display: inline-block;
+   text-align: center;
+        text-decoration: none;
+        background-color: transparent !important;
+    align-items: center;
+  }
+
+    #navbar-centered {
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  font-size: 20px;
+         display: inline-block;
+        align-items: center;
+    }
+
+    #idontlikeyou{
+        font-size: 100px;
+    }
+    .regisguide{
+        font-size: 25px;
+    }
+
+@media screen and (max-width: 5080px) {
+  #navbar {
+    
+  }
+  #navbar a {
+    float: none;
+    display: block;
+    text-align: left;
+  }
+  #navbar-right {
+    float: none;
+  }
+
+    @media (max-width: 1200px) {
+  .navbar-header {
+      float: none;
+  }
+  .navbar-left,.navbar-right {
+      float: none !important;
+  }
+  .navbar-toggle {
+      display: block;
+      z-index: 3000;
+      padding-top: 35px;
+  }
+  .navbar-collapse {
+      border-top: 1px solid transparent;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.1);
+      background-color: black;
+      z-index: 3000;
+      max-height: 70%;
+      height: 70%;
+  }
+  .navbar-fixed-top {
+      top: 0;
+      border-width: 0 0 1px;
+  }
+  .navbar-collapse.collapse {
+      display: none!important;
+  }
+  .navbar-nav {
+      float: none!important;
+      margin-top: 7.5px;
+  }
+  .navbar-nav>li {
+      float: none;
+  }
+  .navbar-nav>li>a {
+      padding-top: 10px;
+      padding-bottom: 10px;
+  }
+  .collapse.in{
+      display:block !important;
+      background-color: black;
+      z-index: 3000;
+      overflow-y: auto;
+      max-height: 70%;
+      height: auto;
+  }
+        #bruh{
+            margin-top: 120px;
+        }
+  .zoom{
+		padding-bottom: 50%;
+	}
+
+
+}
+    #idontwant{
+        margin-left: 0px;
+    }
+    #idontw{
+        margin-left: 30px;
+    }
+    @media(max-width: 1510px){
+        .column2 {
+    width: 30%;
+        }
+    }
+    @media(max-width: 1400px){
+        .column2{
+            width: 46%;
+        }
+        #logonoone{
+            display: none;
+        }
+        #idontw{
+        margin-left: 0px;
+    }
+    }
+    @media(max-width: 700px){
+        .column2{
+            width: 100%;
+        }
+        .social{
+            margin-left: 0px;
+        }
+        #idontwant{
+            margin-left: 15px;
+        }
+        #idontw{
+        margin-left: 15px;
+    }
+        ul{
+            padding-left: 10px;
+        }
+        .button1{
+            margin-left: 10px;
+        }
+        .content2{
+            padding: 50px;
+        }
+        #youretard{
+            padding-top: 100px;
+        }
+        #idontlikeyou{
+            font-size: 65px
+        }
+        .regisguide{
+        font-size: 5vw;
+    }
+    }
+	@media(max-width: 500px){
+		#idontlikeyou{
+			font-size: 12vw;
+		}
+
+	}
+    @media(max-width: 370px){
+        .button2{
+            margin-left: 60px;
+        }
+    }
+    @media(max-width: 340px){
+        .button2{
+            margin-left: 50px;
+        }
+    }
+    @media(max-width: 310px){
+        .button2{
+            margin-left: 40px;
+        }
+    }
+    @font-face {
+                font-family: 'JostBold';
+                src: url(fonts/Jost-Bold.ttf);
+            }
+        @font-face {
+                font-family: 'JostMed';
+                src: url(fonts/Jost-Medium.ttf);
+            }
+        @font-face {
+                font-family: 'JostLight';
+                src: url(fonts/Jost-Light.ttf);
+            }
+}
+
+</style>
+<!-- h2 {
+    align-self: flex-start;
+}
+.event_heading {
+    font-weight: 600;
+    margin-bottom: -10px;
+}
+.event_subheading {
+    margin-bottom: -10px;
+} -->
+<style>
+    :root {
+        --dl-color-gray-500: #595959;
+        --dl-color-gray-700: #999999;
+        --dl-color-gray-900: #D9D9D9;
+        --dl-color-danger-300: #A22020;
+        --dl-color-danger-500: #BF2626;
+        --dl-color-danger-700: #E14747;
+        --dl-color-gray-black: #000000;
+        --dl-color-gray-white: #FFFFFF;
+        --dl-space-space-unit: 8px;
+        --dl-color-primary-100: #003EB3;
+        --dl-color-primary-300: #0074F0;
+        --dl-color-primary-500: #14A9FF;
+        --dl-color-primary-700: #85DCFF;
+        --dl-color-success-300: #199033;
+        --dl-color-success-500: #32A94C;
+        --dl-color-success-700: #4CC366;
+        --dl-radius-radius-round: 50%;
+        --dl-size-size-maxcontent: 1414px;
+        --dl-space-space-halfunit: 4px;
+        --dl-space-space-tenunits: 80px;
+        --dl-radius-radius-radius2: 2px;
+        --dl-radius-radius-radius4: 4px;
+        --dl-radius-radius-radius8: 8px;
+        --dl-space-space-fiveunits: 40px;
+        --dl-space-space-fourunits: 32px;
+        --dl-radius-radius-radius24: 24px;
+        --dl-space-space-doubleunit: 16px;
+        --dl-space-space-tripleunit: 24px;
+        }
+
+    .student_form-get-in-touch {
+    max-width: 100%;
+    display: flex;
+    align-items: center;
+    color: white;
+    padding-top: var(--dl-space-space-fiveunits);
+    padding-left: var(--dl-space-space-tripleunit);
+    padding-right: var(--dl-space-space-tripleunit);
+    flex-direction: column;
+    padding-bottom: var(--dl-space-space-fiveunits);
+    justify-content: flex-start;
+    /* background-color: var(--dl-color-gray-900); */
+    background-image: url("C:\\Users\\joshu\\OneDrive\\Desktop\\My files\\Transcendence\\Background (with logo).png");
+    background-position: center center;
+    }
+    .student_form-text {
+    text-align: center;
+    margin-bottom: var(--dl-space-space-fourunits);
+    }
+    .student_form-content-container {
+    width: 100%;
+    display: flex;
+    align-self: stretch;
+    margin-top: var(--dl-space-space-fiveunits);
+    align-items: center;
+    flex-direction: row;
+    justify-content: center;
+    }
+    .student_form-form-container {
+    display: flex;
+    position: relative;
+    align-self: stretch;
+    align-items: center;
+    padding-top: var(--dl-space-space-fiveunits);
+    margin-right: 0px;
+    padding-left: var(--dl-space-space-tenunits);
+    border-radius: var(--dl-radius-radius-radius8);
+    padding-right: var(--dl-space-space-tenunits);
+    flex-direction: column;
+    padding-bottom: var(--dl-space-space-fiveunits);
+    /* background-color: var(--dl-color-gray-white); */
+    background-color: rgba(60,60,60,0.45);
+    }
+    .student_form-parent-details {
+    font-size: 42px;
+    align-self: flex-start;
+    font-style: normal;
+    font-family: Regis;
+    font-weight: 1000;
+    border-radius: var(--dl-radius-radius-radius4);
+    margin-bottom: var(--dl-space-space-doubleunit);
+    text-transform: none;
+    text-decoration: none;
+    color: white;
+    }
+    .student_form-container {
+    flex: 0 0 auto;
+    width: auto;
+    height: auto;
+    display: flex;
+    align-items: flex-start;
+    flex-direction: row;
+    justify-content: center;
+    }
+    .student_form-text {
+    align-self: flex-start;
+    padding-top: var(--dl-space-space-doubleunit);
+    border-width: 1px;
+    margin-right: var(--dl-space-space-doubleunit);
+    padding-left: var(--dl-space-space-tripleunit);
+    border-radius: var(--dl-radius-radius-radius8);
+    margin-bottom: var(--dl-space-space-doubleunit);
+    padding-right: var(--dl-space-space-tripleunit);
+    padding-bottom: var(--dl-space-space-doubleunit);
+    }
+    .student_form-container1 {
+    flex: 0 0 auto;
+    width: auto;
+    height: auto;
+    display: flex;
+    align-self: flex-start;
+    align-items: flex-start;
+    justify-content: center;
+    }
+    @media(min-width: 770px) {
+        .student_form-container1 {
+            margin:auto;
+        }
+
+    }
+
+    .student_form-item {
+    padding-top: var(--dl-space-space-doubleunit);
+    border-width: 1px;
+    margin-right: var(--dl-space-space-doubleunit);
+    margin-bottom: var(--dl-space-space-doubleunit);
+    border-radius: var(--dl-radius-radius-radius8);
+    padding-right: var(--dl-space-space-tripleunit);
+    padding-bottom: var(--dl-space-space-doubleunit);
+    }
+    .student_form-city {
+    padding-top: var(--dl-space-space-doubleunit);
+    border-width: 1px;
+    margin-left: var(--dl-space-space-doubleunit);
+    margin-right: var(--dl-space-space-doubleunit);
+    padding-left: var(--dl-space-space-tripleunit);
+    border-radius: var(--dl-radius-radius-radius8);
+    margin-bottom: var(--dl-space-space-doubleunit);
+    padding-right: var(--dl-space-space-tripleunit);
+    padding-bottom: var(--dl-space-space-doubleunit);
+    }
+    .student_form-student-details {
+    font-size: 26px;
+    align-self: flex-start;
+    font-style: normal;
+    margin-top: var(--dl-space-space-doubleunit);
+    font-family: Montserrat;
+    font-weight: 700;
+    line-height: 1.55;
+    border-radius: var(--dl-radius-radius-radius4);
+    margin-bottom: var(--dl-space-space-doubleunit);
+    text-transform: none;
+    text-decoration: none;
+    }
+    .student_form-container2 {
+    flex: 0 0 auto;
+    width: auto;
+    height: auto;
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 0px;
+    justify-content: center;
+    }
+    .student_form-container3 {
+    flex: 0 0 auto;
+    width: auto;
+    height: auto;
+    display: flex;
+    align-self: flex-start;
+    align-items: flex-start;
+    justify-content: center;
+    }
+    .student_form-name1 {
+    align-self: flex-start;
+    padding-top: var(--dl-space-space-doubleunit);
+    border-width: 1px;
+    margin-right: var(--dl-space-space-doubleunit);
+    padding-left: var(--dl-space-space-tripleunit);
+    border-radius: var(--dl-radius-radius-radius8);
+    margin-bottom: var(--dl-space-space-doubleunit);
+    padding-right: var(--dl-space-space-tripleunit);
+    padding-bottom: var(--dl-space-space-doubleunit);
+    }
+    .student_form-gender {
+    align-self: flex-start;
+    padding-top: var(--dl-space-space-doubleunit);
+    border-width: 1px;
+    margin-right: var(--dl-space-space-doubleunit);
+    padding-left: var(--dl-space-space-tripleunit);
+    border-radius: var(--dl-radius-radius-radius8);
+    margin-bottom: var(--dl-space-space-doubleunit);
+    padding-right: var(--dl-space-space-tripleunit);
+    padding-bottom: var(--dl-space-space-doubleunit);
+    }
+    .student_form-tutoring-subject {
+    align-self: flex-start;
+    padding-top: var(--dl-space-space-doubleunit);
+    border-width: 1px;
+    margin-right: var(--dl-space-space-doubleunit);
+    padding-left: var(--dl-space-space-tripleunit);
+    border-radius: var(--dl-radius-radius-radius8);
+    margin-bottom: var(--dl-space-space-doubleunit);
+    padding-right: var(--dl-space-space-tripleunit);
+    padding-bottom: var(--dl-space-space-doubleunit);
+    }
+    .student_form-textarea {
+    width: 100%;
+    height: 140px;
+    margin-top: var(--dl-space-space-tripleunit);
+    border-radius: var(--dl-radius-radius-radius8);
+    margin-bottom: var(--dl-space-space-tripleunit);
+    }
+    .student_form-cta-btn {
+    color: var(--dl-color-gray-white);
+    text-align: center;
+    padding-top: var(--dl-space-space-unit);
+    padding-left: var(--dl-space-space-tripleunit);
+    border-radius: var(--dl-radius-radius-radius24);
+    padding-right: var(--dl-space-space-tripleunit);
+    padding-bottom: var(--dl-space-space-unit);
+    background-color: var(--dl-color-gray-black);
+    }
+    .student_form-root-class-name {
+    background-color: var(--dl-color-gray-900);
+    }
+    .student_form-2 {
+        align-self: flex-start;
+        padding-top: var(--dl-space-space-doubleunit);
+        border-width: 1px;
+        margin-right: var(--dl-space-space-doubleunit);
+        padding-left: var(--dl-space-space-tripleunit);
+        border-radius: var(--dl-radius-radius-radius8);
+        margin-bottom: var(--dl-space-space-doubleunit);
+        padding-right: var(--dl-space-space-tripleunit);
+        padding-bottom: var(--dl-space-space-doubleunit);
+    }
+    @media(max-width: 991px) {
+    .student_form-form-container {
+        width: 60%;
+    }
+    .student_form-container {
+        flex-direction: column;
+    }
+    .student_form-email {
+        margin-bottom: var(--dl-space-space-doubleunit);
+    }
+    .student_form-container1 {
+        align-self: center;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+    .student_form-container3 {
+        align-self: center;
+        flex-direction: column;
+    }
+    .student_form-name1 {
+        margin-bottom: var(--dl-space-space-doubleunit);
+    }
+    .student_form-tutoring-subject {
+        align-self: center;
+        margin-bottom: var(--dl-space-space-doubleunit);
+    }
+    }
+    @media(max-width: 767px) {
+    .student_form-content-container {
+        width: 100%;
+        flex-direction: column;
+    }
+    .student_form-form-container {
+        width: 100%;
+        margin-right: 0px;
+        margin-bottom: var(--dl-space-space-fourunits);
+    }
+    }
+    @media(max-width: 479px) {
+    .student_form-content-container {
+        padding-left: 0px;
+    }
+    .student_form-form-container {
+        padding: var(--dl-space-space-tripleunit);
+        margin-right: 0px;
+    }
+    .student_form-parent-details {
+        text-align: center;
+    }
+    .student_form-container {
+        width: 100%;
+        align-self: center;
+        align-items: center;
+        flex-direction: column;
+    }
+    .student_form-text {
+        align-self: center;
+        margin-right: 0px;
+    }
+    input[name="mobile_no"] {
+        margin-left: var(--dl-space-space-doubleunit);
+        margin-right: var(--dl-space-space-doubleunit);
+    }
+    input[name="email"] {
+        margin-left: var(--dl-space-space-tripleunit);
+        margin-bottom: var(--dl-space-space-doubleunit);
+    }
+    .student_form-container1 {
+        align-self: center;
+        flex-direction: column;
+    }
+    .student_form-item {
+        margin-left: var(--dl-space-space-doubleunit);
+        margin-bottom: var(--dl-space-space-doubleunit);
+    }
+    .student_form-student-details {
+        text-align: center;
+    }
+    .student_form-container3 {
+        align-self: center;
+        flex-direction: column;
+    }
+    .student_form-name1 {
+        margin-bottom: var(--dl-space-space-doubleunit);
+    }
+    .student_form-tutoring-subject {
+        margin-bottom: var(--dl-space-space-doubleunit);
+    }
+
+    }
+    
+    #double-del{
+        display: none;
+    }
+    
+    #team2, #team3, #team4, #team5 {
+        display: none;
+    }
+    .agree {
+        margin-top: 30px;
+    }
+</style>
+
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body class="opa">
+
+
+
+    <div id="background"></div>
+
+
+    <div id="navbar" style="opacity: 1; background-color: rgba(0, 0, 0, 0);">
+        <button type="button" data-toggle="collapse" class="navbar-toggle" data-target="#bruh">
+            <a style="margin-top: 0px; margin-right: 0px;padding: 0;" href="#default" id="logo"><span style="font-size: 20px;color: white;">&#9778;</span></a>
+            </button><div class="fade-in"><div style="position: relative;">
+              <a id="logo" href="index.html"><img class="someimg" src="logo.png"></a></div>
+                <div class="container10" style="position: relative;"><div id="bruh" class="collapse navbar-collapse" style="text-align: center;">
+                  <ul class="nav navbar-nav navbar-center" style = "font-family: 'JostBold';">
+                    
+                    <li style="font-family: 'JostBold';"><a href="index.html">HOME</a></li>
+                        <li><a href="format.html">EVENTS</a></li>
+                        <li><a href="about.html">ABOUT</a></li>
+                        <li><a href="regis.html">REGISTER</a></li>
+                        <li><a href="rules.html">RULES</a></li>
+                        <li><a href="Brochure.pdf">BROCHURE</a></li>
+                        <li><a href="team.html">TEAM</a></li> 
+                        <li><a href="contact.html">CONTACT US</a></li>
+                </ul>
+                    </div></div>
+    
+                </div>
+    
+        </div>
+        <script>
+            function checkScroll(){
+            var startY = $('.navbar').height() * 2;
+
+            if($(window).scrollTop() > startY){
+                $('.navbar').addClass("scrolled");
+            }else{
+                $('.navbar').removeClass("scrolled");
+            }
+            }
+
+            if($('.navbar').length > 0){
+                $(window).on("scroll load resize", function(){
+                    checkScroll();
+                });
+            }
+        </script>
+
+        <div>  
+            <form id="jj">
+                <div class="student_form-get-in-touch" style="text-align: center;">
+                    <h1 >
+                        <span style ="text-align:center; font-family: 'JostBold';">
+                            <span style ="text-align:center; font-family: 'JostMed'; color: #A22020;">PARTICIPANT INFORMATION</span>
+                        </span>
+                    </h1>
+                    <div class="cover" style="padding-top: 75px;">     
+                        <div class="student_form-form-container">
+                            <div class="student_form-container">
+                                <div class="student_form-city input" style="padding-left: 15px;">
+                                    <div class="item">
+                                    <label>Institution : </label>
+                                    <input
+                                            type="text"
+                                            placeholder="Name of Institution"
+                                            class="student_form-text input"
+                                            name="institute"
+                                            required
+                                        />
+                                    </div>
+                                </div>
+                                <div class="student_form-city input">
+                                    <div class="item">
+                                    <label>Event :</label>
+
+                                        <select name="event" class="student_form-2" onchange="toggler(this.value, 1)" required>
+                                            <option selected value="" disabled selected>          -----</option>
+                                            <option onclick="toggler()" value="221B" >221B</option>
+                                            <option value="CodeBlooded">Code-Blooded</option>
+                                            <option value="Ventura">Ventura</option>
+                                            <option value="Error404">Error 404</option>
+                                            <option value="Psychology">Psych-Oh</option>
+                                            <option value="Gaming">Stratagem</option>
+                                            <option value="Efevresi">Efevresi </option>
+                                            <option value="F1">Create To Survive</option>
+                                            <option value="Cynasure">Cynasure</option>
+                                            <option value="Erevna">Erevna</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="student_form-city input" id="game_category" style="display: none;">
+                                <div class="item">
+                                <label>Type: </label>
+                                    <select name="game_category" class="student_form-2" onchange="gamer(this.value)">
+                                        <option selected value="" disabled selected >          -----</option>
+                                        <option value="COD" onclick="gamer(this.value)">COD(Mobile)</option>
+                                        <option value="Valorant" onclick="gamer(this.value)">Valorant(PC)</option>
+                                        <option value="Chess" onclick="gamer(this.value)">Chess</option>
+                                        <option value="FC24" onclick="gamer(this.value)">FC Mobile</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="student_form-content-container" id="team1">        
+                        <div class="student_form-form-container">
+                            <h2 style="font-family: 'JostMed';">Team Member 1:</h2>
+                            <div class="student_form-container">
+                                <div class="student_form-city input">
+                                    <label>Name : </label>
+                                    <input
+                                    type="text"
+                                    placeholder="Name"
+                                    class="student_form-text input"
+                                    name="name1"
+                                    required
+                                    />
+                                </div>
+                                <div class="student_form-city input">
+                                    <label>Mobile Number : </label>
+                                    <input
+                                    type="text"
+                                    placeholder="Mobile Number"
+                                    class="student_form-text input"
+                                    name="mobile_no1"
+                                    required
+                                    />
+                                </div>
+                                <div class="student_form-city input">
+                                    <label>Email : </label>
+                                    <input
+                                    type="text"
+                                    placeholder="E-mail"
+                                    class="student_form-text input"
+                                    name="email1"
+                                    required
+                                    />
+                                </div>
+                            </div>
+                            <div class="student_form-container1">
+                                <div class="student_form-item input" style="padding-left: 25px;">
+                                    <center>
+                                    <div class="item">
+                                        <label for="bdate">Date of Birth : </label>
+                                        <input 
+                                        id="bdate" 
+                                        type="date" 
+                                        name="bdate1" 
+                                        class="student_form-text input" 
+                                        required
+                                        />
+                                        <i></i>
+                                    </div>
+                                  </center>
+                                </div>
+                            </div>
+                            <div class="student_form-container" style="margin-left: 7%;">
+                                <div class="student_form-city input">
+                                    <div class="question">
+                                        <label>Gender : </label>
+                                        <div class="question-answer">  
+                                        <div>
+                                            <input 
+                                            type="radio" 
+                                            value="Male" 
+                                            id="radio_1" 
+                                            name="gender1" 
+                                            required
+                                            />
+                                            <label for="radio_1" class="radio"><span>Male</span></label>
+                                        </div>
+                                        <div>
+                                            <input  
+                                            type="radio" 
+                                            value="Female" 
+                                            id="radio_2" 
+                                            name="gender1" 
+                                            required
+                                            />
+                                            <label for="radio_2" class="radio"><span>Female</span></label>
+                                        </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="student_form-city input" style ="text-align:center;"> 
+                                     
+                                </div> 
+                            </div>
+                        </div>
+                    </div>
+                    <div class="student_form-content-container" id="team2" >        
+                        <div class="student_form-form-container">
+                            <h2 style="font-family: 'JostMed';">Team Member 2:</h2>
+                            <div class="student_form-container">
+                                <div class="student_form-city input">
+                                    <label>Name : </label>
+                                    <input
+                                    type="text"
+                                    placeholder="Name"
+                                    class="student_form-text input"
+                                    name="name2"
+                                    />
+                                </div>
+                                <div class="student_form-city input">
+                                    <label>Mobile Number : </label>
+                                    <input
+                                    type="text"
+                                    placeholder="Mobile Number"
+                                    class="student_form-text input"
+                                    name="mobile_no2"
+                                   
+                                    />
+                                </div>
+                                <div class="student_form-city input">
+                                    <label>Email : </label>
+                                    <input
+                                    type="text"
+                                    placeholder="E-mail"
+                                    class="student_form-text input"
+                                    name="email2"
+                                   
+                                    />
+                                </div>
+                            </div>
+                            <div class="student_form-container1">
+                                <div class="student_form-item input" style="padding-left: 25px;">
+                                    <div class="item">
+                                        <label for="bdate">Date of Birth : </label>
+                                        <input 
+                                        id="bdate" 
+                                        type="date" 
+                                        name="bdate2" 
+                                        class="student_form-text input"
+                                       
+                                        />
+                                        <i class=""></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="student_form-container" style="margin-left: 7%;">
+                                <div class="student_form-city input">
+                                    <div class="question">
+                                        <label>Gender : </label>
+                                        <div class="question-answer">  
+                                        <div>
+                                            <input 
+                                            type="radio" 
+                                            value="Male" 
+                                            id="radio_3" 
+                                            name="gender2"
+                                           
+                                            />
+                                            <label for="radio_3" class="radio"><span>Male</span></label>
+                                        </div>
+                                        <div>
+                                            <input  
+                                            type="radio" 
+                                            value="Female" 
+                                            id="radio_4" 
+                                            name="gender2"
+                                   
+                                            />
+                                            <label for="radio_4" class="radio"><span>Female</span></label>
+                                        </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="student_form-city input">
+                                     
+                                </div> 
+                            </div>
+                        </div>
+                    </div>
+                    <div class="student_form-content-container" id="team3" >        
+                        <div class="student_form-form-container">
+                            <h2 style="font-family: 'JostMed';">Team Member 3:</h2>
+                            <div class="student_form-container">
+                                <div class="student_form-city input">
+                                    <label>Name : </label>
+                                    <input
+                                    type="text"
+                                    placeholder="Name"
+                                    class="student_form-text input"
+                                    name="name3"
+                               
+                                    />
+                                </div>
+                                <div class="student_form-city input">
+                                    <label>Mobile Number : </label>
+                                    <input
+                                    type="text"
+                                    placeholder="Mobile Number"
+                                    class="student_form-text input"
+                                    name="mobile_no3"
+                          
+                                    />
+                                </div>
+                                <div class="student_form-city input">
+                                    <label>Email : </label>
+                                    <input
+                                    type="text"
+                                    placeholder="E-mail"
+                                    class="student_form-text input"
+                                    name="email3"
+                              
+                                    />
+                                </div>
+                            </div>
+                            <div class="student_form-container1">
+                                <div class="student_form-item input" style="padding-left: 25px;">
+
+                                    <div class="item">
+                                        <label for="bdate">Date of Birth : </label>
+                                        <input 
+                                        id="bdate" 
+                                        type="date" 
+                                        name="bdate3" 
+                                        class="student_form-text input"
+                                   
+                                        />
+                                        <i class=""></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="student_form-container" style="margin-left: 7%;">
+                                <div class="student_form-city input">
+                                    <div class="question">
+                                        <label>Gender : </label>
+                                        <div class="question-answer">  
+                                        <div>
+                                            <input 
+                                            type="radio" 
+                                            value="Male" 
+                                            id="radio_5" 
+                                            name="gender3"
+                                        
+                                            />
+                                            <label for="radio_5" class="radio"><span>Male</span></label>
+                                        </div>
+                                        <div>
+                                            <input  
+                                            type="radio" 
+                                            value="Female" 
+                                            id="radio_6" 
+                                            name="gender3"
+                                  
+                                            />
+                                            <label for="radio_6" class="radio"><span>Female</span></label>
+                                        </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="student_form-city input">
+                                     
+                                </div> 
+                            </div>
+                        </div>
+                    </div>
+                    <div class="student_form-content-container" id="team4" >        
+                        <div class="student_form-form-container">
+                            <h2 style="font-family: 'JostMed';">Team Member 4:</h2>
+                            <div class="student_form-container">
+                                <div class="student_form-city input">
+                                    <label>Name : </label>
+                                    <input
+                                    type="text"
+                                    placeholder="Name"
+                                    class="student_form-text input"
+                                    name="name4"
+                        
+                                    />
+                                </div>
+                                <div class="student_form-city input">
+                                    <label>Mobile Number : </label>
+                                    <input
+                                    type="text"
+                                    placeholder="Mobile Number"
+                                    class="student_form-text input"
+                                    name="mobile_no4"
+                           
+                                    />
+                                </div>
+                                <div class="student_form-city input">
+                                    <label>Email : </label>
+                                    <input
+                                    type="text"
+                                    placeholder="E-mail"
+                                    class="student_form-text input"
+                                    name="email4"
+                               
+                                    />
+                                </div>
+                            </div>
+                            <div class="student_form-container1">
+                                <div class="student_form-item input" style="padding-left: 25px;">
+                                    <div class="item">
+                                        <label for="bdate">Date of Birth : </label>
+                                        <input 
+                                        id="bdate" 
+                                        type="date" 
+                                        name="bdate4" 
+                                        class="student_form-text input"
+                               
+                                        />
+                                        <i class=""></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="student_form-container" style="margin-left: 1%;">
+                                <div class="student_form-city input">
+                                    <div class="question">
+                                        <label>Gender : </label>
+                                        <div class="question-answer">  
+                                        <div>
+                                            <input 
+                                            type="radio" 
+                                            value="Male" 
+                                            id="radio_7" 
+                                            name="gender4"
+                                     
+                                            />
+                                            <label for="radio_7" class="radio"><span>Male</span></label>
+                                        </div>
+                                        <div>
+                                            <input  
+                                            type="radio" 
+                                            value="Female" 
+                                            id="radio_8" 
+                                            name="gender4"
+                                  
+                                            />
+                                            <label for="radio_8" class="radio"><span>Female</span></label>
+                                        </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="student_form-content-container" id="team5" >        
+                        <div class="student_form-form-container">
+                            <h2 style="font-family: 'JostMed';">Team Member 5:</h2>
+                            <div class="student_form-container">
+                                <div class="student_form-city input">
+                                    <label>Name : </label>
+                                    <input
+                                    type="text"
+                                    placeholder="Name"
+                                    class="student_form-text input"
+                                    name="name5"
+                                
+                                    />
+                                </div>
+                                <div class="student_form-city input">
+                                    <label>Mobile Number : </label>
+                                    <input
+                                    type="text"
+                                    placeholder="Mobile Number"
+                                    class="student_form-text input"
+                                    name="mobile_no5"
+                        
+                                    />
+                                </div>
+                                <div class="student_form-city input">
+                                    <label>Email : </label>
+                                    <input
+                                    type="text"
+                                    placeholder="E-mail"
+                                    class="student_form-text input"
+                                    name="email5"
+                          
+                                    />
+                                </div>
+                            </div>
+                            <div class="student_form-container1">
+                                <div class="student_form-item input" style="padding-left: 25px;">
+                                    <div class="item">
+                                        <label for="bdate">Date of Birth : </label>
+                                        <input 
+                                        id="bdate" 
+                                        type="date" 
+                                        name="bdate5" 
+                                        class="student_form-text input"
+                                    
+                                        />
+                                        <i class=""></i>
+                                    </div>
+                                </div>
+                                
+                            </div>
+                            <div class="student_form-container" style="margin-left: 1%;">
+                                <div class="student_form-city input">
+                                    <div class="question">
+                                        <label>Gender : </label>
+                                        <div class="question-answer">  
+                                        <div>
+                                            <input 
+                                            type="radio" 
+                                            value="Male" 
+                                            id="radio_9" 
+                                            name="gender5"
+                                       
+                                            />
+                                            <label for="radio_9" class="radio"><span>Male</span></label>
+                                        </div>
+                                        <div>
+                                            <input  
+                                            type="radio" 
+                                            value="Female" 
+                                            id="radio_10" 
+                                            name="gender5"
+                                   
+                                            />
+                                            <label for="radio_10" class="radio"><span>Female</span></label>
+                                        </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                <!-- make change in payment button-->
+                <div class="agree">
+                    <input type="checkbox" name="agree" id="agree" required>
+                    <label id="agreelab" for="agree">
+                        <h4 style="display: inline;">I agree to pay Rs. </h4><h4 style="display: inline;" id="amtcheck">300</h4><h4 style="display:inline;"> by online transfer towards Transcendence registration fees</h4>
+                    </label>
+                </div>
+
+                <div class="student_form-city input">
+                    <input id="kushianddaksh" class="student_form-cta-btn anchor ogbutton"  style="background-color: rgb(94, 188, 219);" type="submit" value="PAY Rs. 250">
+                </div>
+                </form>
+
+                <div id="paybtnouter">
+                    <div id="paybtn"style="display: none;">
+                        <form id="paybtnform">
+                            <script src="https://checkout.razorpay.com/v1/payment-button.js" data-payment_button_id="pl_OIArVeHFYvymXi" async> </script>
+                        </form>
+                    </div>
+                </div>
+
+        </div>
+
+        <div id="footer" class="row" style="height: auto; padding-top: 50px;">
+            <center>
+                
+            </center>
+             <center>
+                <div class="irvin_aanya" style="padding-left: 30px;" >
+                    <center><div class="column1" id="idontw" style="margin-right: 50px;padding-top: 20px; display: inline-block; margin-left: -440px;margin-top: 70px;">
+                        <center><h3 style="font-family: 'JostMed'; font-size: 30px; color: #FFD700; text-align: center; margin-left: 500px;margin-top:-50px;">TITLE</h3></center>
+                        <center><h3 style="font-family: 'JostMed'; font-size: 30px; color: #FFD700; text-align: center; margin-left: 500px;margin-top:-15px">SPONSOR</h3></center>
+                        <center><img src="tmcc.png" style="width:250px;margin-left: 500px;margin-top: -50px;""></center>
+                        <h1 style="font-family: 'JostMed'; font-size: 30px; color: red; text-align: center; margin-left: 500px;margin-top:0px">SPONSORS</h1>
+                        <img src="ptaoba.png" style="width:175px;padding-bottom: 20px;margin-left: 500px;margin-top: 40px;">
+                        <img src="micro.png" style="width:160px;padding-bottom: 20px;margin-left: 500px;margin-top: 40px;">
+
+                    </div></center>
+                    <div class="column2" id="foot_links" style="margin-left: 850px;padding-top: 35px;">
+                        <h1 class="social" style="font-family: 'JostMed'; font-size: 30px; color: red; text-align: center;">Quick Links</h1>
+            
+                    <ul style="font-family: 'JostLight'; font-size: 20px; color: white;list-style-type: none;" ><br>
+            
+                        <a href="format.html"><li style="color: white;margin-left: 30px;">Events</li></a>
+                        <a href="about.html"><li style="color: white;margin-left: 30px;">About</li></a>
+                        <a href="regis.html"><li style="color: white;margin-left: 30px;">Register</li></a>
+                        <a href="rules.html"><li style="color: white;margin-left: 30px;">Rules</li></a>
+                        <a href="Brochure.pdf"><li style="color: white;margin-left: 30px;">Brochure</li></a>
+                        <a href="contact.html"><li style="color: white;margin-left: 30px;">Contact Us</li></a>
+                    </ul>
+                        <br>
+                        <h1 class="social" style="font-family: 'JostMed'; font-size: 30px; color: red; text-align: center;">We're Social!</h1>
+                       <a href = "https://www.instagram.com/transcendence.sjbhs/" target="_blank"><i class="fa fa-instagram" aria-hidden="true" style="margin: none; padding: none; color: #fff; font-size:5em"></i></a>
+                      <!--  <a href = "https://www.instagram.com/transcendence.sjbhs/"><button class="button button1" style="width: 50px;height: 50px;border-color: black;color:black;"><i class="fa fa-instagram" aria-hidden="true" style="margin: none; padding: none;margin-left:-20px ; color: red; font-size:5em"></i></button></a> -->
+                      <!-- <a href = "https://www.facebook.com/transcendence.sjbhs"><button class="button button3" style="width: 50px;height: 50px;border-color: black;"><img src="new_logos/fb.png" style="width: 30px;height: auto; margin: none;padding: 0;padding-right: 5px;padding-bottom: 5px;"></button></a> -->
+            
+                        </div>
+                    <div class="column2" id="idontwant" style="margin-right: none;padding-top: 20px; display: inline-block;">
+            
+            
+                        <h1 style="font-family: 'JostMed'; font-size: 30px; color: red; text-align: center;"></h1>
+                        <center><img></center>
+            
+                        <center><img></center>
+            
+                        <center><img></center>
+                    </div>
+            </center>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <!-- <p style="font-family: 'JostMed'; font-size: 15px; font-weight: 600; color: grey; text-align: center; margin-bottom:30px ;"> <span>&#169;</span>  2022 St Joseph's Boys' High School. All Rights Reserved</p> -->
+            <p style="font-family: 'JostMed'; font-size: 15px; font-weight: 600; color: #a4a4a4; text-align: center; margin-left: 100px;">Website designed and developed by<br>Aayan Bothra &emsp; | &emsp; Chris D'Souza <br> Nikhil Wintifred</p>
+        </div>
+        </div>
+
+
+        <script>
+            var amt = 250;
+            var team_no = 1;
+            var solo=0;
+            var duo=0;
+            var trio=0;
+            var quad=0;
+            var penta=0;
+            var slab = 250;
+            function toggler(val) { 
+                solo=0;
+                duo=0;
+                trio=0;
+                quad=0;
+                penta=0;
+                document.getElementById("game_category").style.display = "none";
+                if (val=="221B"){
+                    amt = 750;
+                    team_no = 3;
+                    trio =1;
+                }
+                if (val=="Gaming"){
+                    team_no = 1;
+                    document.getElementById("game_category").style.display = "block";                
+                }
+                if (val=="CodeBlooded"){
+                    amt = 500;
+                    team_no = 2;
+                    duo=1;
+                }
+                if (val=="Ventura"){
+                    amt = 500;
+                    team_no = 2;
+                    duo=1;
+                }
+                
+                if (val=="Psychology"){
+                    amt = 500;
+                    team_no = 2;
+                    duo=1;
+                }
+                
+                if (val=="Efevresi"){
+                    amt = 500;
+                    team_no = 2;
+                    duo=1;
+                }
+                if (val=="F1"){
+                    amt = 500;
+                    team_no = 2;
+                    duo=1;
+                }
+                if (val=="Cynasure"){
+                    amt = 300;
+                    team_no = 1;
+                    solo=1;
+                }
+                if (val=="Error404"){
+                    amt = 500;
+                    team_no = 2;
+                    duo=1;
+                }
+                if (val=="Erevna"){
+                    amt = 500;
+                    team_no = 2;
+                    duo=1;
+                }
+                
+                team_data(team_no);
+
+
+                var form1 = document.getElementById("paybtn");
+                form1.remove();
+
+                var div1 = document.getElementById("paybtnouter");
+                var div2 = document.createElement('div');
+                div2.id = "paybtn";
+                div2.style.display = "none";
+                var form = document.createElement('form');
+                form.id = 'paybtnform';
+
+                var myscript = document.createElement('script');
+                myscript.id = "paybtnsrc";
+                myscript.setAttribute('src','https://checkout.razorpay.com/v1/payment-button.js');
+                myscript.setAttribute('data-payment_button_id','pl_OIArVeHFYvymXi');        //change id
+                myscript.setAttribute('data-prefill.amount.solo', solo);    //change prefill
+                myscript.setAttribute('data-prefill.amount.duo', duo);    //change prefill
+                myscript.setAttribute('data-prefill.amount.trio', trio);    //change prefill
+                myscript.setAttribute('data-prefill.amount.quad', quad);    //change prefill
+                myscript.setAttribute('data-prefill.amount.penta', penta);    //change prefill
+                // else if(slab==250){
+                //     myscript.setAttribute('data-prefill.amount.Slab_2', team_no);    //change prefill
+                // }
+
+                form.appendChild(myscript);
+                div2.appendChild(form);
+                div1.appendChild(div2);
+
+
+
+                document.getElementById("kushianddaksh").value="PAY Rs. "+amt;
+                document.getElementById('amtcheck').innerHTML = amt;
+            
+            }
+
+        function gamer(val) {
+            if(val=="COD"){
+                team_no = 4;
+                quad =1;
+                amt=1000;
+            }
+            if(val=="Valorant"){
+                team_no = 5;
+                penta=1;
+                amt=1250;
+            }
+            if(val=="Chess"){
+                team_no = 1;
+                solo=1;
+                amt=300;
+            }
+            if(val=="FC24"){
+                team_no = 1;
+                solo=1;
+                amt=300;
+            }
+
+            team_data(team_no);
+            var form1 = document.getElementById("paybtn");
+                form1.remove();
+
+                var div1 = document.getElementById("paybtnouter");
+                var div2 = document.createElement('div');
+                div2.id = "paybtn";
+                div2.style.display = "none";
+                var form = document.createElement('form');
+                form.id = 'paybtnform';
+
+                var myscript = document.createElement('script');
+                myscript.id = "paybtnsrc";
+                myscript.setAttribute('src','https://checkout.razorpay.com/v1/payment-button.js');
+                myscript.setAttribute('data-payment_button_id','pl_OIArVeHFYvymXi');        //change id
+                myscript.setAttribute('data-prefill.amount.solo', solo);    //change prefill
+                myscript.setAttribute('data-prefill.amount.duo', duo);    //change prefill
+                myscript.setAttribute('data-prefill.amount.trio', trio);    //change prefill
+                myscript.setAttribute('data-prefill.amount.quad', quad);    //change prefill
+                myscript.setAttribute('data-prefill.amount.penta', penta);    //change prefill
+                // else if(slab==250){
+                //     myscript.setAttribute('data-prefill.amount.Slab_2', team_no);    //change prefill
+                // }
+
+                form.appendChild(myscript);
+                div2.appendChild(form);
+                div1.appendChild(div2);
+
+
+
+            document.getElementById("kushianddaksh").value="PAY Rs. "+amt;
+            document.getElementById('amtcheck').innerHTML = amt;
+        }
+
+
+            function team_data(val) {
+
+                if(val == 1){
+                    document.getElementById("team2").style.display = "none";
+                    document.getElementById("team3").style.display = "none";
+                    document.getElementById("team4").style.display = "none";
+                    document.getElementById("team5").style.display = "none";
+                }
+                if(val == 2){
+                    document.getElementById("team2").style.display = "flex";
+                    document.getElementById("team3").style.display = "none";
+                    document.getElementById("team4").style.display = "none";
+                    document.getElementById("team5").style.display = "none";
+                }
+                if(val == 3){
+                    document.getElementById("team2").style.display = "flex";
+                    document.getElementById("team3").style.display = "flex";
+                    document.getElementById("team4").style.display = "none";
+                    document.getElementById("team5").style.display = "none";
+                }
+                if(val == 4){
+                    document.getElementById("team2").style.display = "flex";
+                    document.getElementById("team3").style.display = "flex";
+                    document.getElementById("team4").style.display = "flex";
+                    document.getElementById("team5").style.display = "none";
+                }
+                if(val == 5){
+                    document.getElementById("team2").style.display = "flex";
+                    document.getElementById("team3").style.display = "flex";
+                    document.getElementById("team4").style.display = "flex";
+                    document.getElementById("team5").style.display = "flex";
+                }
+                team_no = val;
+
+
+                document.getElementById("kushianddaksh").value="PAY Rs. "+amt;
+                document.getElementById('amtcheck').innerHTML = amt;
+            }
+
+            let form = document.getElementById("jj");
+            form.addEventListener('submit', (e)=>{
+                e.preventDefault();
+                let data = new FormData(form);
+                fetch("https://script.google.com/macros/s/AKfycbwKoChcNmDBPf8qvP3j3BNtadcarkDb4FdF8Z-EZDyqdTpmbQn07XxsuTpzBJAyhVHinw/exec",{
+                    method: "POST",
+                    body: data
+                    }) 
+                    .then(res => res.text())
+                    .then(res => console.log(data));
+                document.getElementById("kushianddaksh").style.display = "none";
+                document.getElementById("paybtn").style.display = "block";
+            })
+        </script>
+    </div>
+
+    </body>
+</html>
